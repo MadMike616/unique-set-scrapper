@@ -47,6 +47,8 @@ jobs:
           $LASTEXITCODE = 0
 
           $hash = (Get-FileHash -Algorithm SHA256 -LiteralPath $dll).Hash
+          $checksum = 'build/Release/SHA256SUMS.txt'
+          [System.IO.File]::WriteAllText($checksum, "$($hash.ToLowerInvariant())  $([System.IO.Path]::GetFileName($dll))`n", [System.Text.Encoding]::ASCII)
           $notes = @"
           ## Unique/Set Scrapper $env:RELEASE_TAG
 
@@ -55,8 +57,8 @@ jobs:
           ### Install
 
           1. Copy d2rl-unique-rune-cube.dll to the active mod's d2rloader/plugins/ directory.
-          2. Copy unique-rune-cube.toml to the active mod's d2rloader/config/ directory and customize it if desired.
-          3. Restart D2RLoader.
+          2. Start D2RLoader. The plugin creates its TOML automatically on first launch.
+          3. Close the game before editing the generated settings and restart to apply changes. Preserve existing settings when updating.
 
           ### Compatibility
 
@@ -70,7 +72,7 @@ jobs:
 
           gh release create $env:RELEASE_TAG `
             $dll `
-            'config/unique-rune-cube.toml' `
+            $checksum `
             --repo $env:GITHUB_REPOSITORY `
             --title "Unique/Set Scrapper $env:RELEASE_TAG" `
             --notes-file release-notes.md `

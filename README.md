@@ -30,9 +30,13 @@ the configuration.
 
 Copy `d2rl-unique-rune-cube.dll` to the active mod's
 `d2rloader/plugins/` directory (or the loader's shared
-`d2rloader/plugins/` directory). Copy `unique-rune-cube.toml` to that mod's
-`d2rloader/config/` directory, then start D2R through D2RLoader. Place one
-unique or set item in the Horadric Cube and press Transmute.
+`d2rloader/plugins/` directory), then start D2R through D2RLoader. First
+launch creates `d2rloader/config/unique-rune-cube.toml` automatically. Close
+the game before editing the generated settings and restart to apply changes.
+Keep an existing TOML when updating. Place one unique or set item in the
+Horadric Cube and press Transmute.
+
+Download `SHA256SUMS.txt` from the same release to verify the DLL.
 
 The plugin requires an authoritative local game or TCP/IP host. Remote clients
 cannot perform the item transaction.
@@ -58,7 +62,7 @@ cmake --build build --config Release --target unique_rune_cube
 
 The Release DLL is `build/Release/d2rl-unique-rune-cube.dll`. The
 `Release build` workflow builds with CMake's Release configuration and
-publishes the versioned GitHub release with the DLL and TOML template.
+publishes the versioned GitHub release with the DLL and `SHA256SUMS.txt`.
 
 ## License
 

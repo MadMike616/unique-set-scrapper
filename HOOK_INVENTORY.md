@@ -6,10 +6,10 @@
 |---|---|
 | Plugin name | Unique/Set Scrapper |
 | Plugin ID | unique-rune-cube |
-| Release version | 0.3.2 |
-| Inventory updated | 2026-11-08 |
-| Source revision | Tag v0.3.2 (release commit) |
-| D2R build(s) audited | D2R 3.3.93847 (user validation reported for v0.3.1; v0.3.2 not validated) |
+| Release version | 1.3.2 |
+| Inventory updated | 2026-11-27 |
+| Source revision | v1.3.2 release source |
+| D2R build(s) audited | D2R 3.3.93847 (user validation reported for v0.3.1; v1.3.2 not validated) |
 | D2RLoader SDK / Plugin ABI | PluginSDK 0.4.0 / Plugin ABI 4 |
 | Audit status | Complete |
 
@@ -33,4 +33,6 @@ None identified in the current inventory; this is not a compatibility guarantee.
 
 ## Audit notes
 
-No hook-site changes from v0.3.1. The v0.3.2 release changes version metadata and rebuilds in Release configuration. In-game validation of this exact release remains pending.
+No hook-site changes from v0.3.1. The v1.3.2 release changes version metadata and rebuilds in Release configuration. In-game validation of this exact release remains pending.
+
+Release 1.3.2 review: no native hook, patch, vtable, or OS input/message hook targets changed. Existing validation limits remain applicable.

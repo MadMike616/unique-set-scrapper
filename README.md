@@ -1,5 +1,7 @@
 # Unique/Set Scrapper
 
+Current release: 1.3.2. Updated loader SDK compatibility while preserving the existing scrapping recipes and saved probabilities.
+
 Unique/Set Scrapper is a D2RLoader client plugin that adds a Horadric Cube
 transmutation:
 
